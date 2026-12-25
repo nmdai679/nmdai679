@@ -1,7 +1,7 @@
 ## Hi, I'm Nguyen Minh Dai
 
 Final-year double-major student in **Information Technology (GPA 3.43/4.0)** and **Informatics Education** at **Ho Chi Minh City University of Education (HCMUE)**.  
-Available for **Full-time Internships (Starting Jan/Feb 2027)** in **QA / Automation Testing**, **Business Analysis / Application Support**, or **EdTech**.
+Available for **Full-time Internships (Starting Jan/Feb 2027)** in **QA / Automation Testing**, **Web Development**, **Business Analysis**, or **EdTech**.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-nmdai679.github.io-0f172a?style=flat-square&logo=googlechrome&logoColor=white)](https://nmdai679.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-nmdai679-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/nmdai679)
@@ -17,6 +17,9 @@ Available for **Full-time Internships (Starting Jan/Feb 2027)** in **QA / Automa
 | **HCMUE BookSwap** | Team of 3 — Email OTP auth, wishlist UI, order lifecycle, admin moderation & dispute handling | PHP (CodeIgniter 3), MySQL, Pusher, Gemini API | [Repo](https://github.com/nmdai679/PHP_CodeIgniter_TradingDocument) · [Demo](https://pass-sach.42web.io) |
 | **AI E-Learning Courseware** (`COMP1820`) | Lesson 2 Owner (15 commits) — Interactive browser classifier, 3D mascot, Moodle H5P packaging & QA checks | JavaScript, TensorFlow.js, Three.js, Moodle H5P | [Repo](https://github.com/nmdai679/Elearning) |
 | **ZENITH — 3D Action Game** | Team of 3 (47 commits, 13 merged PRs) — Bilingual VI/EN UI, JSON save/load, Lava Boss & PlayMode tests | Unity 6, C#, Git/GitHub PRs | [Repo](https://github.com/nmdai679/Zenith) |
+| **NNice Karaoke Management System** | OOAD Modeling (Use Case, Sequence, Class Diagrams) & Frontend Support — room booking, billing, Admin/Staff permissions | UML / OOAD, React, TypeScript | [Repo](https://github.com/nmdai679/FE_PTTKHDT_KaraokeNNice) |
+
+> **Exploratory AI & Algorithm Coursework:** Also built university mini-projects in applied AI and algorithms including [EV-Planner](https://github.com/nmdai679/EV-Planner) (Flask + A\* route planning), [Temp_ChatBox](https://github.com/nmdai679/Temp_ChatBox) (RAG PDF assistant), [loan_prediction](https://github.com/nmdai679/loan_prediction) (Machine Learning), and [FuzzyLogic](https://github.com/nmdai679/FuzzyLogic).
 
 ---
 
@@ -36,6 +39,7 @@ Available for **Full-time Internships (Starting Jan/Feb 2027)** in **QA / Automa
   ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
   ![HTML5/CSS3](https://img.shields.io/badge/HTML_%2F_CSS-E34F26?style=flat-square&logo=html5&logoColor=white)
 - **Analysis, EdTech & Collaboration:**  
+  ![UML](https://img.shields.io/badge/UML_(Use_Case_%2F_Sequence_%2F_Class)-334155?style=flat-square)
   ![Moodle H5P](https://img.shields.io/badge/Moodle_H5P-F98012?style=flat-square&logo=moodle&logoColor=white)
   ![Git](https://img.shields.io/badge/Git_%26_GitHub-181717?style=flat-square&logo=github&logoColor=white)
   ![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white)
